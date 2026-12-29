@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "publications": [
     {
       "title": "An adaptive control analytic framework for epidemic dynamics and strategy evolution in healthcare systems",
@@ -51,9 +51,13 @@
       "doi": "10.1016/j.health.2024.100318",
       "type": "journal",
       "venue": "Healthcare Analytics",
-      "authors": [],
+      "authors": [
+        "Mansura Akter",
+        "Muntasir Alam",
+        "M. Kamrujjaman"
+      ],
       "tags": [],
-      "citations": 0,
+      "citations": 11,
       "abstract": "",
       "url": "https://doi.org/10.1016/j.health.2024.100318"
     },
